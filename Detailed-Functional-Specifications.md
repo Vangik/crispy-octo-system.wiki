@@ -1,4 +1,3 @@
-# Detailed Functional Specifications
 
 ## 1. User Registration:
 **Objective**: Allow participants to register for the camp using their phone numbers.
