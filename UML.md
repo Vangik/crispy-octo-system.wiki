@@ -1,5 +1,6 @@
 Activity diagram:
-Activity Diagram Description:
+
+<img width="385" alt="Screenshot 2023-11-12 at 18 59 38" src="https://github.com/Vangik/crispy-octo-system/assets/38313181/d2ce878d-2166-4b92-be58-4705ceeee353">
 
 1. Start:
 The process begins when the participant logs in to the CampBot system.
