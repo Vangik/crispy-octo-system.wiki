@@ -13,7 +13,7 @@
 **Excel Tables:** The database for NezvidaneBot is implemented using Excel tables. These tables store crucial information such as user details, quest data, and virtual currency transactions.
 
 ## RESTful Architecture
-**REST API:** NezvidaneBot follows a RESTful architecture for communication between the bot and the server. This involves using standard HTTP methods (GET, POST, PUT, DELETE) to perform operations on resources (data stored in Excel tables).
+**REST API:** NezvidaneBot follows a RESTful architecture for communication between the bot and the server. This involves using standard HTTP methods (GET, POST, PUT, DELETE) to perform operations on resources (data stored in Excel tables). In addition to typical CRUD (Create, Read, Update, Delete) operations, the REST API in NezvidaneBot extends its functionality to include the creation of notifications for users.
 
 ## Microservices Architecture
 **Functionality Modules:** NezvidaneBot is designed with modular functionality, resembling a microservices architecture. Each key feature (Registration, Educational Materials, Daily Quests, Virtual Currency System) operates independently, enhancing scalability and maintainability.
